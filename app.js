@@ -180,18 +180,6 @@ function screenList() {
   const wrap = document.createElement("div");
   wrap.className = "list";
 
-  const addCard = document.createElement("div");
-  addCard.className = "addCard";
-  addCard.innerHTML = `
-    <div>
-      <div class="label">＋ 曲を追加する</div>
-      <div class="hint">Sectionごとにスクショを選んで保存</div>
-    </div>
-    <div class="pill">NEW</div>
-  `;
-  addCard.addEventListener("click", () => navigate("edit", "new"));
-  wrap.appendChild(addCard);
-
   const listEl = document.createElement("div");
   listEl.id = "songList";
   listEl.className = "list";
